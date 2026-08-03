@@ -1,0 +1,8 @@
+{
+  "run_id": "lab-sample-001",
+  "vault": "example-lab-evidence-vault",
+  "key": "runs/lab-sample-001/bundle.tar.gz",
+  "version_id": "EXAMPLEVERSIONID",
+  "captured_at_utc": "2026-08-03T03:41:46Z",
+  "note": "Synthetic receipt for portfolio replay. Real vault names and version IDs are not committed."
+}
