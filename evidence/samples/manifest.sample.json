@@ -1,0 +1,32 @@
+{
+  "run_id": "lab-20260803T034146Z",
+  "captured_at_utc": "2026-08-03T03:41:46Z",
+  "git_commit": "REDACTED_FOR_PUBLIC_SAMPLE",
+  "terraform_version": "1.6.x",
+  "artifacts": [
+    {
+      "path": "plan.json",
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "note": "Live plan.json is generated locally and never committed"
+    },
+    {
+      "path": "state.json",
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "note": "Live state.json may contain ARNs; keep it out of git"
+    },
+    {
+      "path": "commit.txt",
+      "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    },
+    {
+      "path": "version.txt",
+      "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+    }
+  ],
+  "vault_upload": {
+    "bucket": "example-lab-evidence-vault",
+    "key": "runs/lab-20260803T034146Z/bundle.tar.gz",
+    "object_lock": "compliance / retention enabled",
+    "version_id": "EXAMPLEVERSIONID"
+  }
+}

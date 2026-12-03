@@ -1,11 +1,30 @@
-﻿# Terraform
+﻿# Terraform local state, plans, and plugin cache
 .terraform/
+.terraform.tfstate.lock.info
 *.tfstate
-*.tfstate.backup
-*.tfvars
+*.tfstate.*
+*.tfplan
 tfplan
 crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+*.tfvars
+*.tfvars.json
 
-# OS
+# Captured live evidence (may contain account ARNs / resource IDs)
+**/evidence/plan.json
+**/evidence/state.json
+**/evidence/*.tar.gz
+**/evidence/bundle-*/
+
+# Python / OS noise
+__pycache__/
+*.pyc
 .DS_Store
 Thumbs.db
+.venv/
+.env
+.env.*
