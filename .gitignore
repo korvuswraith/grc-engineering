@@ -5,6 +5,9 @@
 *.tfstate.*
 *.tfplan
 tfplan
+plan.out
+*.plan
+plan.pretty.json
 crash.log
 crash.*.log
 override.tf
